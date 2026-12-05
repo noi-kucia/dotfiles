@@ -95,9 +95,8 @@ else
   export EDITOR='nvim'
 fi
 
-# Vim & Nvim configuration
-# The .config/vim/.vimrc will load .config/nvim/.vimrc if neovim is detected
-export VIMINIT="source $HOME/.config/vim/.vimrc"
+# Vim
+alias vim='vim -u ${HOME}/.config/vim/.vimrc'
 
 # Compilation flags
 # export ARCHFLAGS="-arch $(uname -m)"
